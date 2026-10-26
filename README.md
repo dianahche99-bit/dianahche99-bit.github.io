@@ -18,3 +18,9 @@ Scraped country data (name, capital, population, area) from a live website using
 Applied univariate, bivariate, multivariate, and target-variable analysis to the Titanic dataset to find which passenger characteristics were most linked to survival.
 
 **[View project →](https://github.com/dianahche99-bit/Exploratory-Data-Analysis)**
+
+### House Price Prediction — Linear Regression
+
+Built a Linear Regression model to predict house prices and diagnosed why it performed poorly, tracing the problem to outliers found during exploratory analysis.
+
+**[View project →](https://github.com/dianahche99-bit/Linear_regression_house_prices)**
